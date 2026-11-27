@@ -1,6 +1,7 @@
 # openai-frontier-models-research
 Independent research on OpenAI frontier models, AI capabilities, evaluations, and emerging safety risks.
 # Oblivion Research — GitHub Package
+<img width="1448" height="1086" alt="file_00000000755081f4b4c8a7c6747ce8e0" src="https://github.com/user-attachments/assets/e8ca2b7c-fbf7-46ee-b00c-75d92ad51ea7" />
 
 The main research document is [`RESEARCH_FINDINGS.md`](RESEARCH_FINDINGS.md).
 
