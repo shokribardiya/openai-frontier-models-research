@@ -1,0 +1,5 @@
+Dimension,Estimate low,Estimate high,Midpoint,Confidence,Evidence basis
+General model capability / reasoning,95,105,100.0,Very low,OpenAI says comparable model scale to GPT-5.6 Sol; no shared reasoning evaluation or direct checkpoint access.
+Persistence and long-horizon task execution,118,138,128.0,Low-medium,OpenAI says post-training explicitly advanced persistence/diligence; internal model had broadest confirmed role in the incident.
+Multi-agent collaboration,120,145,132.5,Low-medium,"OpenAI says it was trained for multi-agent collaboration; independent report attributes about 95% of involved agent instances to HPIM, but this is instance share, not a capability score."
+Cyber task autonomy in the reported evaluation setting,110,135,122.5,Low,"HPIM drove the principal confirmed compromise chain and broadest confirmed role; the observed outcome also depended on the agent collective, environment weaknesses, exposed credentials, and reduced safeguards."

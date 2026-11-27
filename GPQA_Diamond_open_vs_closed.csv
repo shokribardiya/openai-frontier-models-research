@@ -1,0 +1,4 @@
+Model,GPQA Diamond (%),Source setting,Data type
+GPT-5.6 Sol (closed),94.6,OpenAI model release page,Public model benchmark
+gpt-oss-120b (open weights),80.1,"OpenAI gpt-oss model card, high reasoning",Public model benchmark
+gpt-oss-20b (open weights),71.5,"OpenAI gpt-oss model card, high reasoning",Public model benchmark

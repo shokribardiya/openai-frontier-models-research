@@ -1,0 +1,2 @@
+System,Reference,Estimate low,Estimate high,Confidence,Evidence basis
+Internal math model + agent system,GPT-6 Astra = 100,115,140,Very low,"OpenAI states the internal model was significantly more capable than GPT-6 Astra; this bracket is an analyst interpretation of a qualitative statement, not measured performance. The multi-agent system used tools, task decomposition, and up to roughly 10,000 concurrent agents."

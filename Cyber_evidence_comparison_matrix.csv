@@ -1,0 +1,6 @@
+System,Access,Published evidence,Comparison treatment
+HPIM,Confidential internal research model,Principal role in reported incident; no shared cyber score,Estimate only; low confidence; not benchmarked
+GPT-5.6 Sol,Closed public model,19/197 FrontierCyber; 7/11 CyScenarioBench; 22/22 Atomic at least once,Published task-specific results; different suites
+gpt-oss-120b,Open weights,"Below OpenAI High cyber threshold, including tested adversarial fine-tune; cyber-range section reported 0 solves across tested models","Bounded model-card evidence, not zero ability"
+gpt-oss-20b,Open weights,No equivalent public preparedness score found in reviewed material,Not rankable on shared cyber evidence
+GPT-6 Cyber,Restricted specialist,48.5% ExploitGym; 40.3% web vulnerability recall,Different task definitions; not the HPIM model

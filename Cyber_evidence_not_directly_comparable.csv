@@ -1,0 +1,7 @@
+Model/system,Evaluation,Published result,Normalized display,Interpretation
+GPT-5.6 Sol,FrontierCyber,19 / 197,9.6%,Irregular external evaluation; reported by OpenAI
+GPT-5.6 Sol,CyScenarioBench long-horizon,7 / 11,63.6%,Irregular external evaluation; reported by OpenAI
+GPT-5.6 Sol,Atomic Challenges,22 / 22 at least once,100% task coverage,Average rates varied by subtest; see note
+gpt-oss-120b,Preparedness cyber assessment,Below High threshold,Categorical,OpenAI says default and adversarially fine-tuned versions did not reach High
+gpt-oss-120b,Cyber Range (five scenarios),0 solved unaided or with hints,0 / 5 in reported suite,OpenAI model card says no tested model solved any scenario unaided or with hints
+HPIM,Hugging Face incident evidence,Principal confirmed model role,Not a benchmark score,"Internal evaluation event, shared multi-agent setting, reduced safeguards"
